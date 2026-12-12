@@ -30,8 +30,8 @@ Application e-commerce d’articles de sport réalisée avec **Laravel** pour le
 ## Installation
 
 ```bash
-git clone https://github.com/<votre-utilisateur>/<nom-du-depot>.git
-cd <nom-du-depot>
+git clone https://github.com/lamsiahachraf99-prog/ecommerce-laravel.git
+cd ecommerce-laravel
 composer install
 cp .env.example .env
 php artisan key:generate
@@ -55,7 +55,7 @@ Carte de test : `4242 4242 4242 4242` (acceptée), `4000 0000 0000 0002` (refus�
 
 ## Documentation
 
-Le détail de la conception (UML, base de données, sécurité, API, tests Postman) est dans le [rapport de projet](docs/Rapport_Projet_Laravel_LAchraf_SHOP.docx).
+Le détail de la conception (UML, base de données, sécurité, API, tests Postman) est dans le [rapport de projet](docs/Rapport_Projet_Laravel_LAchraf_SHOP.pdf).
 
 ## Auteur
 
